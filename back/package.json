@@ -8,7 +8,7 @@
     "db:reset": "rm -f data/documents.sqlite"
   },
   "dependencies": {
-    "@nestjs/common": "^11.1.2",
+    "@nestjs/common": "^11.2.13",
     "@nestjs/core": "^11.1.2",
     "better-sqlite3": "^11.10.0"
   },
